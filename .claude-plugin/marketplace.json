@@ -1,0 +1,15 @@
+{
+  "name": "tse-skills-demo",
+  "description": "Skills for a Technical Support Engineering team",
+  "owner": {
+    "name": "sgtschnoodlejuice"
+  },
+  "plugins": [
+    {
+      "name": "tse-skills-demo",
+      "description": "Ticket triage and support workflows",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
