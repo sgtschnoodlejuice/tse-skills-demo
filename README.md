@@ -5,7 +5,7 @@ Claude Code skills for a Technical Support Engineering team: reusable, tested in
 ## Install
 
 ```
-/plugin marketplace add <github-user>/tse-skills-demo
+/plugin marketplace add sgtschnoodlejuice/tse-skills-demo
 /plugin install tse-skills-demo@tse-skills-demo
 ```
 
